@@ -1,0 +1,21 @@
+Chip,"Gain, dB","Noise figure, dB","DC offset, mV",Result,"DC after, mV",Result after,Real fault
+1,40.0,4.74,4.95,PASS,-0.04,PASS,none
+2,40.29,4.86,4.89,PASS,-0.11,PASS,none
+3,36.5,4.15,1.13,FAIL,0.13,FAIL,weak amplifier
+4,31.95,4.8,-0.34,FAIL,-0.34,FAIL,weak amplifier
+5,35.89,4.85,-0.03,FAIL,-0.03,FAIL,weak amplifier
+6,39.51,7.74,1.92,FAIL,-0.08,FAIL,noisy input
+7,39.87,3.92,3.3,PASS,0.3,PASS,none
+8,39.65,8.41,3.8,FAIL,-0.2,FAIL,noisy input
+9,40.35,4.99,2.42,PASS,0.42,PASS,none
+10,39.59,4.94,0.08,PASS,0.08,PASS,none
+11,40.37,4.49,0.98,PASS,-0.02,PASS,none
+12,39.56,4.56,-1.77,PASS,0.23,PASS,none
+13,39.65,5.28,-1.21,PASS,-0.21,PASS,none
+14,40.48,4.87,40.19,FAIL,8.19,PASS,dc leak
+15,40.18,4.21,-0.6,PASS,0.4,PASS,none
+16,39.74,4.5,45.0,FAIL,13.0,FAIL,dc leak
+17,39.71,9.83,-2.0,FAIL,0.0,FAIL,noisy input
+18,40.16,4.16,3.45,PASS,0.45,PASS,none
+19,40.44,5.32,0.7,PASS,-0.3,PASS,none
+20,39.65,4.26,4.28,PASS,0.28,PASS,none

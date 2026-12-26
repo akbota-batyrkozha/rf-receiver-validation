@@ -1,0 +1,9 @@
+Chip,Real fault,AI,Rule,Reason
+3,weak amplifier,weak amplifier,weak amplifier,gain is below 39 dB
+4,weak amplifier,weak amplifier,weak amplifier,gain is below 39 dB
+5,weak amplifier,weak amplifier,weak amplifier,gain is below 39 dB
+6,noisy input,noisy input,noisy input,noise figure exceeds 6 dB
+8,noisy input,noisy input,noisy input,noise figure exceeds 6 dB
+14,dc leak,dc leak,dc leak,DC offset exceeds 10 mV
+16,dc leak,dc leak,dc leak,DC offset exceeds 10 mV
+17,noisy input,noisy input,noisy input,noise figure exceeds 6 dB
